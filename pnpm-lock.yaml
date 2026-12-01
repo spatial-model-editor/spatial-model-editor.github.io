@@ -208,15 +208,15 @@ importers:
   .:
     dependencies:
       bootstrap:
-        specifier: 5.3.8
-        version: 5.3.8(@popperjs/core@2.11.8)
+        specifier: 5.3.9
+        version: 5.3.9(@popperjs/core@2.11.8)
       bootstrap-icons:
         specifier: 1.13.2
         version: 1.13.2
     devDependencies:
       "@11ty/eleventy":
-        specifier: 3.1.7
-        version: 3.1.7(supports-color@10.2.2)
+        specifier: 3.1.8
+        version: 3.1.8(supports-color@10.2.2)
       "@11ty/eleventy-fetch":
         specifier: 6.0.1
         version: 6.0.1(supports-color@10.2.2)
@@ -286,10 +286,10 @@ packages:
       }
     engines: { node: ">=18" }
 
-  "@11ty/eleventy@3.1.7":
+  "@11ty/eleventy@3.1.8":
     resolution:
       {
-        integrity: sha512-ioyq2V884tmKDxVH80OPq5cCn4IJqfV4p2BzznxNDn7o7LbA/g5RDl7zYLk5B/TUgoFyLO+dFbIawBWpAHxlyA==,
+        integrity: sha512-nzwVWco4TBETroX7yARBtHlX8P1TWfqHZtQKc5LQ4vyBSbE8dw8lA5gsMWs9VpWqWoLdfnHCLl/r8hT8qOFvwg==,
       }
     engines: { node: ">=18" }
     hasBin: true
@@ -308,18 +308,6 @@ packages:
       }
     engines: { node: ">=14" }
 
-  "@11ty/nunjucks@3.3.0":
-    resolution:
-      {
-        integrity: sha512-kmMWFLcTMVeniw5G/pYV/uvPL/rN3Nm4WjRtkL9gZoXYh4cbME09ubVTHVJFr/G/h6wR89qJ8jULVqYJ4HI3yg==,
-      }
-    hasBin: true
-    peerDependencies:
-      "@11ty/chokidar-with-glob-support": ^1.1.0
-    peerDependenciesMeta:
-      "@11ty/chokidar-with-glob-support":
-        optional: true
-
   "@11ty/posthtml-urls@1.0.3":
     resolution:
       {
@@ -327,10 +315,10 @@ packages:
       }
     engines: { node: ">= 6" }
 
-  "@11ty/recursive-copy@4.0.4":
+  "@11ty/recursive-copy@4.0.6":
     resolution:
       {
-        integrity: sha512-oI7m8pa7/IAU/3lqRU9vjBbs20iKFo7x+1K9kT3aVira6scc1X9MjBdgLCHzLJeJ7iB6wydioA+kr9/qPnvmlQ==,
+        integrity: sha512-+mdqG79jXufZnY0nD/ZWOsT7i8lxqXRtaO0TotpV4fD3qrHlPonEz2izTsbENAlzpsq5+QpwuHnH4RZoalx44g==,
       }
     engines: { node: ">=18" }
 
@@ -461,10 +449,10 @@ packages:
         integrity: sha512-fAU1Ly3dH7hwRg+CB8EZ0Vl0fF80zgXHeUVJyfUOKzoURr+TbwISbCW5tKUoQLERaWYG2emTCybcPbD96hdD1A==,
       }
 
-  bootstrap@5.3.8:
+  bootstrap@5.3.9:
     resolution:
       {
-        integrity: sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==,
+        integrity: sha512-20cU0rcfw8WdxtVbmfU+xT2EjvVTw9Ror/h1Qvd7DXCujRg8OO9mdBCsmTHdJFf3BuadmBNJtgIuUXsBqSkk/w==,
       }
     peerDependencies:
       "@popperjs/core": ^2.11.8
@@ -881,12 +869,6 @@ packages:
       }
     hasBin: true
 
-  mdurl@2.0.0:
-    resolution:
-      {
-        integrity: sha512-Lf+9+2r+Tdp5wXDXC4PcIBjTDtq4UKjCPMQhKIuzpJNW0b96kVqSwW0bT7FhRSfmAiFYgP+SCRvdrDozfh0U5w==,
-      }
-
   mdurl@2.1.0:
     resolution:
       {
@@ -914,12 +896,6 @@ packages:
       }
     engines: { node: ">=10.0.0" }
     hasBin: true
-
-  minimatch@3.1.5:
-    resolution:
-      {
-        integrity: sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w==,
-      }
 
   minimist@1.2.8:
     resolution:
@@ -977,6 +953,19 @@ packages:
       }
     engines: { node: ">=0.10.0" }
 
+  nunjucks@3.2.4:
+    resolution:
+      {
+        integrity: sha512-26XRV6BhkgK0VOxfbU5cQI+ICFUtMLixv1noZn1tGU38kQH5A5nmmbk/O45xdyBhD1esk47nKrY0mvQpZIhRjQ==,
+      }
+    engines: { node: ">= 6.9.0" }
+    hasBin: true
+    peerDependencies:
+      chokidar: ^3.3.0
+    peerDependenciesMeta:
+      chokidar:
+        optional: true
+
   on-finished@2.4.1:
     resolution:
       {
@@ -1015,13 +1004,6 @@ packages:
       {
         integrity: sha512-uWlGT3YSnK9x3BQJaOdcZwrnV6hPpd8jFH1/ucpiLRPh/2zCVJKS19E4GvYHvaCcACn3foXZ0cLB9Wrx1KGe5g==,
       }
-
-  picomatch@4.0.4:
-    resolution:
-      {
-        integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==,
-      }
-    engines: { node: ">=12" }
 
   picomatch@4.0.7:
     resolution:
@@ -1324,7 +1306,7 @@ snapshots:
 
   "@11ty/eleventy-utils@3.0.1": {}
 
-  "@11ty/eleventy@3.1.7(supports-color@10.2.2)":
+  "@11ty/eleventy@3.1.8(supports-color@10.2.2)":
     dependencies:
       "@11ty/chokidar-with-glob-support": 1.1.0
       "@11ty/dependency-tree": 4.0.2
@@ -1334,7 +1316,7 @@ snapshots:
       "@11ty/eleventy-utils": 2.0.7
       "@11ty/lodash-custom": 4.17.21
       "@11ty/posthtml-urls": 1.0.3
-      "@11ty/recursive-copy": 4.0.4
+      "@11ty/recursive-copy": 4.0.6
       "@sindresorhus/slugify": 2.2.1
       bcp-47-normalize: 2.3.0
       debug: 4.4.3(supports-color@10.2.2)
@@ -1351,7 +1333,7 @@ snapshots:
       minimist: 1.2.8
       moo: 0.5.2
       node-retrieve-globals: 6.0.1
-      nunjucks: "@11ty/nunjucks@3.3.0(@11ty/chokidar-with-glob-support@1.1.0)"
+      nunjucks: 3.2.4
       picomatch: 4.0.7
       please-upgrade-node: 3.2.0
       posthtml: 0.16.7
@@ -1361,6 +1343,7 @@ snapshots:
       tinyglobby: 0.2.17
     transitivePeerDependencies:
       - bufferutil
+      - chokidar
       - supports-color
       - utf-8-validate
 
@@ -1373,14 +1356,6 @@ snapshots:
 
   "@11ty/lodash-custom@4.17.21": {}
 
-  "@11ty/nunjucks@3.3.0(@11ty/chokidar-with-glob-support@1.1.0)":
-    dependencies:
-      a-sync-waterfall: 1.0.1
-      asap: 2.0.6
-      commander: 5.1.0
-    optionalDependencies:
-      "@11ty/chokidar-with-glob-support": 1.1.0
-
   "@11ty/posthtml-urls@1.0.3":
     dependencies:
       evaluate-value: 2.0.0
@@ -1388,11 +1363,11 @@ snapshots:
       list-to-array: 1.1.0
       parse-srcset: 1.0.2
 
-  "@11ty/recursive-copy@4.0.4":
+  "@11ty/recursive-copy@4.0.6":
     dependencies:
+      brace-expansion: 1.1.21
       errno: 1.0.0
       junk: 3.1.0
-      minimatch: 3.1.5
       slash: 3.0.0
 
   "@jridgewell/gen-mapping@0.3.13":
@@ -1458,7 +1433,7 @@ snapshots:
 
   bootstrap-icons@1.13.2: {}
 
-  bootstrap@5.3.8(@popperjs/core@2.11.8):
+  bootstrap@5.3.9(@popperjs/core@2.11.8):
     dependencies:
       "@popperjs/core": 2.11.8
 
@@ -1563,9 +1538,9 @@ snapshots:
     dependencies:
       is-extendable: 0.1.1
 
-  fdir@6.5.0(picomatch@4.0.4):
+  fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
-      picomatch: 4.0.4
+      picomatch: 4.0.7
 
   filesize@10.1.6: {}
 
@@ -1664,7 +1639,7 @@ snapshots:
       argparse: 2.0.1
       entities: 4.5.0
       linkify-it: 5.0.2
-      mdurl: 2.0.0
+      mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
 
@@ -1677,8 +1652,6 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 3.0.0
 
-  mdurl@2.0.0: {}
-
   mdurl@2.1.0: {}
 
   mime-db@1.54.0: {}
@@ -1688,10 +1661,6 @@ snapshots:
       mime-db: 1.54.0
 
   mime@3.0.0: {}
-
-  minimatch@3.1.5:
-    dependencies:
-      brace-expansion: 1.1.21
 
   minimist@1.2.8: {}
 
@@ -1718,6 +1687,12 @@ snapshots:
 
   normalize-path@3.0.0: {}
 
+  nunjucks@3.2.4:
+    dependencies:
+      a-sync-waterfall: 1.0.1
+      asap: 2.0.6
+      commander: 5.1.0
+
   on-finished@2.4.1:
     dependencies:
       ee-first: 1.1.1
@@ -1737,8 +1712,6 @@ snapshots:
     dependencies:
       no-case: 3.0.4
       tslib: 2.8.1
-
-  picomatch@4.0.4: {}
 
   picomatch@4.0.7: {}
 
@@ -1831,8 +1804,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.4)
-      picomatch: 4.0.4
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   toidentifier@1.0.1: {}
 
