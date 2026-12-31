@@ -1242,10 +1242,10 @@ packages:
         integrity: sha512-IGjKp/o0NL3Bso1PymYURCJxMPNAf/ILOpendP9f5B6e1rTJgdgiOvgfoT8VxCAdY+Wisb9uhGaJJf3yZ2V9nw==,
       }
 
-  ws@8.21.0:
+  ws@8.23.4:
     resolution:
       {
-        integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==,
+        integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==,
       }
     engines: { node: ">=10.0.0" }
     peerDependencies:
@@ -1295,7 +1295,7 @@ snapshots:
       send: 1.2.1(supports-color@10.2.2)
       ssri: 11.0.0
       urlpattern-polyfill: 10.1.0
-      ws: 8.21.0
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -1846,6 +1846,6 @@ snapshots:
 
   urlpattern-polyfill@10.1.0: {}
 
-  ws@8.21.0: {}
+  ws@8.23.4: {}
 
   yaml@2.9.1: {}
