@@ -15,14 +15,14 @@
   "packageManager": "pnpm@12.8.1",
   "author": "Liam Keegan",
   "dependencies": {
-    "bootstrap": "5.3.8",
+    "bootstrap": "5.3.9",
     "bootstrap-icons": "1.13.2"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.7",
+    "@11ty/eleventy": "3.2.0",
     "@11ty/eleventy-fetch": "6.0.1",
-    "html-minifier-terser": "7.2.0",
-    "markdown-it": "15.0.3",
+    "html-minifier-terser": "8.0.0",
+    "markdown-it": "15.2.2",
     "yaml": "2.9.1"
   }
 }
